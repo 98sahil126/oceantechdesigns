@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Management Platform</title>
+   <link rel="stylesheet" href="socialmedia.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <!-- Left Sidebar -->
+    <div class="sidebar">
+        <div class="logo">Social Platforms</div>
+        
+        <div class="nav-item">
+            <i class="fa-brands fa-instagram"></i>
+            <span class="nav-text">Instagram</span>
+        </div>
+        
+        <div class="nav-item">
+            <i class="fa-brands fa-facebook"></i>
+            <span class="nav-text">Facebook</span>
+        </div>
+        
+        <div class="nav-item">
+            <i class="fa-brands fa-youtube"></i>
+            <span class="nav-text">YouTube</span>
+        </div>
+        
+        <div class="nav-item">
+            <i class="fa-brands fa-snapchat"></i>
+            <span class="nav-text">Snapchat</span>
+        </div>
+        
+        <div class="nav-item">
+            <i class="fa-brands fa-twitter"></i>
+            <span class="nav-text">Twitter</span>
+        </div>
+        
+        <div class="nav-item profile">
+            <img src="/api/placeholder/32/32" alt="Profile">
+            <span class="nav-text">Profile</span>
+        </div>
+        
+        <div class="nav-item">
+            <i class="fa-solid fa-bars"></i>
+            <span class="nav-text">More</span>
+        </div>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Stories Section (Brand Logos) -->
+        <div class="stories" id="brand-stories">
+            <!-- Brand stories will be dynamically added here -->
+        </div>  
+        
+        <!-- Posts Area -->
+        <div class="posts" id="posts-container">
+            <!-- Default post as placeholder -->
+            <div class="post" id="default-post">
+                <div class="post-header">
+                    <div class="post-avatar">
+                        <img src="/api/placeholder/32/32" alt="Post user">
+                    </div>
+                    <div>
+                        <div class="post-username">theweddinglamha</div>
+                        <div class="post-location">Delhi, India</div>
+                    </div>
+                    <div class="post-options">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+                </div>
+                
+                <div class="post-image">
+                    <img src="/api/placeholder/600/600" alt="Post image">
+                </div>
+                
+                <div class="post-actions">
+                    <div class="post-action">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="post-action">
+                        <i class="fa-regular fa-comment"></i>
+                    </div>
+                    <div class="post-action">
+                        <i class="fa-regular fa-paper-plane"></i>
+                    </div>
+                    <div class="post-action">
+                        <i class="fa-regular fa-bookmark"></i>
+                    </div>
+                </div>
+                
+                <div class="post-content">
+                    <div class="post-likes">1,234 likes</div>
+                    <div class="post-caption">
+                        <span>theweddinglamha</span> Tap on a brand story circle above to see their latest posts!
+                    </div>
+                    <div class="post-time">5 hours ago</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Right Sidebar -->
+    <div class="right-sidebar">
+        <div class="user-info">
+            <div class="user-avatar">
+                <img src="/api/placeholder/56/56" alt="User">
+            </div>
+            <div class="user-details">
+                <h4>98sahil126</h4>
+                <p>Sahil Vaghela</p>
+            </div>
+            <div class="switch" style="margin-left: auto; color: #0095f6; font-weight: bold; font-size: 14px; cursor: pointer;">Switch</div>
+        </div>
+        
+        <div class="section-header">
+            <div class="section-title">Suggested for you</div>
+            <div class="section-action">See All</div>
+        </div>
+        
+        <!-- Suggestions -->
+        <div class="suggestion">
+            <div class="suggestion-avatar">
+                <img src="/api/placeholder/32/32" alt="Suggestion 1">
+            </div>
+            <div class="suggestion-info">
+                <div class="suggestion-username">mr.spark_</div>
+                <div class="suggestion-details">Followed by thakernitu and 5 more</div>
+            </div>
+            <div class="follow-button">Follow</div>
+        </div>
+        
+        <div class="suggestion">
+            <div class="suggestion-avatar">
+                <img src="/api/placeholder/32/32" alt="Suggestion 2">
+            </div>
+            <div class="suggestion-info">
+                <div class="suggestion-username">mr._ad_goswami</div>
+                <div class="suggestion-details">Followed by rjs_ahir0312 and 6 more</div>
+            </div>
+            <div class="follow-button">Follow</div>
+        </div>
+        
+        <div class="suggestion">
+            <div class="suggestion-avatar">
+                <img src="/api/placeholder/32/32" alt="Suggestion 3">
+            </div>
+            <div class="suggestion-info">
+                <div class="suggestion-username">pratik_kotadiya</div>
+                <div class="suggestion-details">Followed by mitul_0113 and 5 more</div>
+            </div>
+            <div class="follow-button">Follow</div>
+        </div>
+        
+        <div class="suggestion">
+            <div class="suggestion-avatar">
+                <img src="/api/placeholder/32/32" alt="Suggestion 4">
+            </div>
+            <div class="suggestion-info">
+                <div class="suggestion-username">cashikha84</div>
+                <div class="suggestion-details">Followed by ca_sagar_parmar</div>
+            </div>
+            <div class="follow-button">Follow</div>
+        </div>
+        
+        <div class="suggestion">
+            <div class="suggestion-avatar">
+                <img src="/api/placeholder/32/32" alt="Suggestion 5">
+            </div>
+            <div class="suggestion-info">
+                <div class="suggestion-username">icaiahmedabad</div>
+                <div class="suggestion-details">Followed by ca_aishwarya + 5 more</div>
+            </div>
+            <div class="follow-button">Follow</div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <div class="footer-links">
+                <div class="footer-link">About</div>
+                <div class="footer-link">Help</div>
+                <div class="footer-link">Press</div>
+                <div class="footer-link">API</div>
+                <div class="footer-link">Jobs</div>
+                <div class="footer-link">Privacy</div>
+                <div class="footer-link">Terms</div>
+                <div class="footer-link">Locations</div>
+                <div class="footer-link">Language</div>
+                <div class="footer-link">Meta Verified</div>
+            </div>
+            
+            <div class="copyright">© 2025 INSTAGRAM FROM META</div>
+        </div>
+    </div>
+    
+   <script src="socialmedia.js"></script>
+</body>
+</html>
